@@ -20,7 +20,6 @@
 
 ### Как запустить
 
-+ todo: npm-script
-+ todo: docker compose
++ todo: локально ФРОНТ + БЭК + AI-ключ
++ todo: docker compose + AI-ключ
 + todo: деплой на домене
-+ todo: AI-ключ
